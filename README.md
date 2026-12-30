@@ -1,5 +1,7 @@
 # How many passengers should planners expect?
 
+[AI & analytics portfolio](https://github.com/Aryan-Sorout/Projects) · Forecasting · Time series
+
 Across five annual forecasts, mean absolute error fell about 30%. In 1958 the trend model missed by 43,000 passengers per month on average, over three times the seasonal baseline error.
 
 ![Analysis results](report.png)
